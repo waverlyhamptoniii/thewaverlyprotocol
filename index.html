@@ -1,112 +1,61 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Waverly Hampton III — Engineer | Filmmaker | Game Dev</title>
-<meta name="description" content="Waverly Hampton III is an engineer, filmmaker, and game developer. Founder of Wisher Studios, home of Token Gamer Company and GameOne Games.">
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Waverly Hampton III | The Waverly Protocol</title>
+<meta name="description" content="Films, electrical engineering and independent games by Waverly Hampton III. Watch Jamie Weavor: Surrealtor Teasor, Sangre and the Team 13 voice-controlled wheelchair demo.">
 <link rel="canonical" href="https://thewaverlyprotocol.com/">
-<meta property="og:title" content="Waverly Hampton III — Engineer | Filmmaker | Game Dev">
-<meta property="og:description" content="Founder of Wisher Studios, home of Token Gamer Company and GameOne Games.">
-<meta property="og:type" content="profile">
-<meta property="og:url" content="https://thewaverlyprotocol.com/">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[
-{"@type":"Person","@id":"https://thewaverlyprotocol.com/#waverly-hampton-iii","name":"Waverly Hampton III","url":"https://thewaverlyprotocol.com/","jobTitle":["Engineer","Filmmaker","Game Developer"],"description":"Waverly Hampton III is an engineer, filmmaker, and game developer, and the founder of Wisher Studios.","email":"waverlyhampton3@icloud.com","worksFor":{"@id":"https://wisherstudios.com/#wisher-studios"},"sameAs":["https://wisherstudios.com/","https://www.instagram.com/waverlyhamptoniii/","https://www.threads.com/@waverlyhamptoniii","https://www.facebook.com/waverly.hamptoniii.54","https://www.youtube.com/@waverlyhampton3","https://www.tiktok.com/@waverlyhampton3","https://github.com/waverlyhamptoniii"]},
-{"@type":"Organization","@id":"https://wisherstudios.com/#wisher-studios","name":"Wisher Studios","url":"https://wisherstudios.com/","founder":{"@id":"https://thewaverlyprotocol.com/#waverly-hampton-iii"},"brand":{"@type":"Brand","name":"GameOne Games","url":"https://gameonegames.com/"},"sameAs":["https://www.facebook.com/profile.php?id=61598237006680","https://github.com/gameonegames"]},
-{"@type":"VideoGame","name":"Horder: Survivor","url":"https://gameonegames.com/horder/","author":{"@id":"https://thewaverlyprotocol.com/#waverly-hampton-iii"},"publisher":{"@id":"https://wisherstudios.com/#wisher-studios"},"gamePlatform":["iOS","Android","macOS","Apple TV"]}
-]}
-</script>
+<meta property="og:title" content="The Waverly Protocol | Waverly Hampton III">
+<meta property="og:description" content="Selected work in film, engineering and independent games.">
+<meta property="og:image" content="https://i.ytimg.com/vi/q9nFmdT-cyQ/maxresdefault.jpg">
+<meta property="og:url" content="https://thewaverlyprotocol.com/"><meta property="og:type" content="profile">
+<meta name="theme-color" content="#081418">
 <style>
-:root{--bg:#070b16;--line:#1e2c4a;--text:#e8eefc;--muted:#93a4c7;--cyan:#37e0ff;--violet:#8b5cff;--amber:#ffb347}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;overflow-x:hidden}
-body::before{content:"";position:fixed;inset:0;background:radial-gradient(700px 400px at 85% -5%,rgba(139,92,255,.25),transparent 60%),radial-gradient(700px 420px at -10% 30%,rgba(55,224,255,.16),transparent 60%),linear-gradient(rgba(55,224,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(55,224,255,.05) 1px,transparent 1px);background-size:auto,auto,44px 44px,44px 44px;pointer-events:none;z-index:0}
-#loader{position:fixed;inset:0;background:var(--bg);z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;transition:opacity .6s ease,visibility .6s}
-#loader.done{opacity:0;visibility:hidden}
-.ring{width:84px;height:84px;border-radius:50%;border:3px solid var(--line);border-top-color:var(--cyan);border-right-color:var(--violet);animation:spin 1s linear infinite;position:relative}
-.ring::after{content:"W";position:absolute;inset:0;display:grid;place-items:center;font-size:30px;font-weight:700;color:var(--cyan)}
-@keyframes spin{to{transform:rotate(360deg)}}
-#loadmsg{color:var(--muted);font-size:13px;letter-spacing:.18em;text-transform:uppercase}
-#loadbar{width:200px;height:3px;background:var(--line);border-radius:2px;overflow:hidden}
-#loadfill{height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--violet));transition:width .25s ease}
-main{position:relative;z-index:1;max-width:880px;margin:0 auto;padding:64px 24px 80px}
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
-.reveal.in{opacity:1;transform:none}
-.kicker{color:var(--cyan);letter-spacing:.3em;font-size:12px;text-transform:uppercase}
-h1{font-family:system-ui,-apple-system,sans-serif;font-size:clamp(2.4rem,7vw,4.2rem);line-height:1.02;margin:14px 0 10px;font-weight:800}
-h1 .grad{background:linear-gradient(90deg,var(--cyan),var(--violet),var(--amber));-webkit-background-clip:text;background-clip:text;color:transparent}
-.tagline{font-size:clamp(1rem,2.6vw,1.3rem);color:var(--muted);margin:0 0 26px}
-.tagline b{color:var(--text);font-weight:600}
-.cursor{display:inline-block;width:9px;height:1.05em;background:var(--cyan);vertical-align:-2px;margin-left:4px;animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-.lede{font-family:system-ui,sans-serif;font-size:1.08rem;line-height:1.65;color:#c9d6f2;max-width:640px}
-h2{font-family:system-ui,sans-serif;font-size:1.5rem;margin:56px 0 6px}
-h2::before{content:"// ";color:var(--cyan);font-family:ui-monospace,monospace;font-size:1.1rem}
-.sub{color:var(--muted);font-size:.9rem;margin:0 0 20px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.card{display:block;background:linear-gradient(160deg,rgba(255,255,255,.04),rgba(255,255,255,.01));border:1px solid var(--line);border-radius:16px;padding:22px;text-decoration:none;color:var(--text);transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .35s,box-shadow .35s;position:relative;overflow:hidden}
-.card::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(55,224,255,.14) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s ease}
-.card:hover{transform:translateY(-5px);border-color:var(--cyan);box-shadow:0 18px 40px rgba(0,0,0,.45)}
-.card:hover::after{transform:translateX(120%)}
-.card .tag{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--amber)}
-.card h3{font-family:system-ui,sans-serif;margin:10px 0 8px;font-size:1.2rem}
-.card p{font-family:system-ui,sans-serif;color:var(--muted);line-height:1.55;margin:0;font-size:.95rem}
-.card .go{margin-top:16px;color:var(--cyan);font-size:.85rem}
-.socials{display:flex;flex-wrap:wrap;gap:12px}
-.pill{display:inline-flex;gap:8px;border:1px solid var(--line);border-radius:999px;padding:11px 18px;color:var(--text);text-decoration:none;font-size:.9rem;background:rgba(255,255,255,.03);transition:all .3s}
-.pill:hover{border-color:var(--violet);transform:translateY(-3px);box-shadow:0 10px 24px rgba(139,92,255,.25)}
-.pill span{color:var(--muted)}
-.cta{margin-top:64px;border:1px solid var(--line);border-radius:20px;padding:34px;background:linear-gradient(140deg,rgba(55,224,255,.1),rgba(139,92,255,.12));text-align:center}
-.cta h2{margin-top:0}.cta h2::before{content:""}
-.btn{display:inline-block;margin-top:14px;background:linear-gradient(90deg,var(--cyan),var(--violet));color:#06101f;font-weight:700;text-decoration:none;padding:14px 28px;border-radius:999px;font-family:system-ui,sans-serif;transition:transform .3s,box-shadow .3s}
-.btn:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 14px 34px rgba(55,224,255,.35)}
-footer{margin-top:64px;color:var(--muted);font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;border-top:1px solid var(--line);padding-top:22px}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}#loader{display:none}}
-</style>
-</head>
-<body>
-<div id="loader" aria-hidden="true"><div class="ring"></div><div id="loadmsg">booting the waverly protocol</div><div id="loadbar"><div id="loadfill"></div></div></div>
-<main>
-<section class="reveal">
-<div class="kicker">the waverly protocol</div>
-<h1>Waverly<br>Hampton <span class="grad">III</span></h1>
-<p class="tagline"><b>Engineer</b> | <b>Filmmaker</b> | <b>Game Dev</b><span class="cursor"></span></p>
-<p class="lede">I build at the overlap of hardware, software, and storytelling — games you can play, films you can watch, and machines that move people. Founder of <strong>Wisher Studios</strong>, home of <strong>Token Gamer Company</strong> and <strong>GameOne Games</strong>.</p>
-</section>
-<section class="reveal"><h2>Games</h2><p class="sub">playable now + in the lab</p><div class="grid">
-<a class="card" href="https://wisherstudios.com/"><div class="tag">Entertainment company</div><h3>Wisher Studios</h3><p>Home of Token Gamer Company and GameOne Games.</p><div class="go">Visit Wisher Studios →</div></a>
-<a class="card" href="https://gameonegames.com/horder/"><div class="tag">Out now · iOS + Android</div><h3>Horder: Survivor</h3><p>Fight monster hordes above ground, dig escape routes below. 100 levels, The Gauntlet, Dark Mode, and Ho Ho Horders.</p><div class="go">Play it →</div></a>
-<a class="card" href="https://gameonegames.com/"><div class="tag">Studio</div><h3>GameOne Games</h3><p>Independent games. Original worlds. The studio label of Token Gamer Company — see what's in development.</p><div class="go">Visit the studio →</div></a>
-<a class="card" href="https://apps.apple.com/us/app/horder-survivor/id6828972134"><div class="tag">App Store</div><h3>Horder on iPhone, iPad, Mac + Apple TV</h3><p>Try 3 runs free. Unlock the full game with a one-time purchase — no ads, no subscription.</p><div class="go">Download →</div></a>
-</div></section>
-<section class="reveal"><h2>Film</h2><p class="sub">written, produced + directed by Waverly Hampton III</p><div class="grid">
-<a class="card" href="https://www.youtube.com/watch?v=q9nFmdT-cyQ"><div class="tag">Short film · teaser</div><h3>Jamie Weavor: Surrealtor Teasor</h3><p>Jamie Weavor sells a young couple their first home. Reality has other plans.</p><div class="go">Watch →</div></a>
-<a class="card" href="https://www.youtube.com/watch?v=sRf0pt10a0g"><div class="tag">Short film · horror</div><h3>Sangre</h3><p>A young woman finds herself haunted by the demon, Sangre.</p><div class="go">Watch →</div></a>
-<a class="card" href="https://www.threads.com/@waverlyhamptoniii/post/DgZ5klECftw"><div class="tag">In the works · 2027</div><h3>Prisms</h3><p>Light, split open. Follow along as it takes shape.</p><div class="go">Follow →</div></a>
-</div></section>
-<section class="reveal"><h2>Engineering</h2><p class="sub">electrical engineer by training, builder by habit</p><div class="grid">
-<a class="card" href="https://www.threads.com/@waverlyhamptoniii/post/DfvaFQPDBx2"><div class="tag">Senior design</div><h3>Voice-Controlled Wheelchair</h3><p>Eight months building mobility tech for severely disabled people — the project that wired engineering to purpose.</p><div class="go">See it →</div></a>
-<a class="card" href="https://github.com/waverlyhamptoniii"><div class="tag">Code</div><h3>GitHub — @waverlyhamptoniii</h3><p>Personal builds and experiments. GameOne code lives separately under the studio.</p><div class="go">Browse →</div></a>
-</div></section>
-<section class="reveal"><h2>Find me</h2><p class="sub">same human, every platform</p><div class="socials">
-<a class="pill" href="https://wisherstudios.com/">Wisher Studios <span>wisherstudios.com</span></a>
-<a class="pill" href="https://www.instagram.com/waverlyhamptoniii/">Instagram <span>@waverlyhamptoniii</span></a>
-<a class="pill" href="https://www.threads.com/@waverlyhamptoniii">Threads <span>@waverlyhamptoniii</span></a>
-<a class="pill" href="https://www.facebook.com/waverly.hamptoniii.54">Facebook <span>Waverly Hampton III</span></a>
-<a class="pill" href="https://www.youtube.com/@waverlyhampton3">YouTube <span>@waverlyhampton3</span></a>
-<a class="pill" href="https://www.tiktok.com/@waverlyhampton3">TikTok <span>@waverlyhampton3</span></a>
-<a class="pill" href="https://github.com/waverlyhamptoniii">GitHub <span>@waverlyhamptoniii</span></a>
-</div></section>
-<section class="cta reveal"><h2>Players. Press. Future partners.</h2><p class="sub" style="margin:0">Let's talk games, film, or building something strange and new.</p><a class="btn" href="mailto:waverlyhampton3@icloud.com">waverlyhampton3@icloud.com</a></section>
-<footer><span>Copyright 20XX Waverly Hampton III</span><span>Engineer | Filmmaker | Game Dev</span></footer>
-</main>
+*{box-sizing:border-box}html{color-scheme:dark;scroll-padding-top:24px}body{margin:0;background:#081418;color:#f3f6ee;font:16px/1.55 system-ui,sans-serif;--a:#9bf5cb;--muted:#b0c2c3;--line:#334448;--mono:ui-monospace,Menlo,monospace}
+body:before{content:"";position:absolute;inset:0 0 auto;height:750px;z-index:-1;background:linear-gradient(transparent 55%,#081418),repeating-linear-gradient(90deg,#93ffe00a 0 1px,transparent 1px 48px),repeating-linear-gradient(#93ffe00a 0 1px,transparent 1px 48px),radial-gradient(ellipse at 75% 20%,#143235,transparent 65%)}
+.wrap{width:min(90%,1220px);margin:auto}header,nav,.row,footer,.links{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+header{padding:22px 0;border-bottom:1px solid var(--line)}
+a{color:inherit;text-decoration:none}a:hover,.accent,.more{color:var(--a)}:focus-visible{outline:3px solid var(--a);outline-offset:5px}
+nav a,.links a,.more{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:550}
+.brand,.label{font:600 12px/1.4 var(--mono);letter-spacing:.11em;text-transform:uppercase}
+.brand{display:flex;gap:14px;align-items:center}.brand i{width:29px;height:24px;transform:skew(-18deg);background:linear-gradient(90deg,var(--a) 22%,transparent 22% 39%,var(--a) 39% 61%,transparent 61% 78%,var(--a) 78%)}
+.hero{padding:clamp(46px,6vw,86px) 0 54px}.hero p{font-size:clamp(17px,1.65vw,24px);margin:18px 0 0}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.06;letter-spacing:-.05em}h1{font-size:clamp(45px,8.1vw,110px);font-weight:720}h1 span{color:var(--a)}.cursor{display:inline-block;background:var(--a);height:.9em;width: .38em;margin-left:.35em;animation:blink 1s steps(2) 3}
+@keyframes blink{50%{opacity:0}}p,footer{color:var(--muted)}.label{color:var(--a)}.row{margin-bottom:15px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.frame{display:block;position:relative;overflow:hidden;aspect-ratio:16/10;background:#153033;border-radius:6px}.frame img{width:100%;height:100%;object-fit:cover;transition:transform .4s}.frame:hover img{transform:scale(1.04)}.frame:after{content:"";position:absolute;inset:0;border:1px solid #ffffff26;border-radius:inherit;background:linear-gradient(transparent 55%,#0008)}
+.play{position:absolute;bottom:16px;left:16px;z-index:1;background:#f3f6ee;color:#081418;padding:10px 17px;border-radius:30px;font-size:13px;font-weight:700}.play:before{content:"▶";margin-right:9px;font-size:11px}.frame:hover .play{background:var(--a)}
+article small{display:block;color:#a7baba;font:12px var(--mono);margin:20px 0 10px}h3{font-size:clamp(23px,2vw,30px);letter-spacing:-.035em}article p{margin-top:11px;font-size:15px}.line{border-top:1px solid var(--line);margin-top:45px;padding-top:24px}
+.split{display:grid;grid-template-columns:1fr 1.25fr;gap:6vw;margin-top:60px;padding-top:50px;border-top:1px solid var(--line)}h2{font-size:clamp(34px,4.2vw,62px);margin-top:18px}.copy p{margin:0 0 16px;max-width:60ch}.links{justify-content:flex-start;gap:4px 24px}.links a{color:var(--a)}.links a:hover,.more:hover{text-decoration:underline}.email{display:inline-block;padding:13px 26px;background:var(--a);color:#081418!important;font-weight:700;border-radius:40px}.email:hover{background:white}footer{font-size:13px;padding:30px 0 45px}
+dialog{width:min(95%,980px);padding:16px;border:1px solid var(--line);background:#081418;color:white}dialog::backdrop{background:#010608ed}button{background:none;border:1px solid var(--line);padding:11px 17px;border-radius:30px;color:white;cursor:pointer}iframe{width:100%;aspect-ratio:16/9;border:0;display:block}dialog.short{max-width:min(95%,460px,44vh)}.short iframe{aspect-ratio:9/16;max-height:65vh}
+@media(max-width:800px){header{gap:10px;padding:20px 0 8px}nav{width:100%;gap:6px}nav a{font-size:13px}.hero{padding:40px 0 32px}.grid,.split{grid-template-columns:1fr;gap:32px}.split{margin-top:38px;padding-top:32px;gap:20px}.row{gap:6px}.label{font-size:11px}.frame{aspect-ratio:16/9}article small{margin-top:13px}h1{font-size:clamp(36px,11vw,77px);max-width:7.4em}h1 span{white-space:nowrap}.hero p{font-size:16px;text-wrap:balance}.links{gap:0 16px}footer{gap:6px}.line{margin-top:24px}.brand{font-size:11px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+article:nth-child(2) img{filter:brightness(1.45)}
+</style></head><body>
+<div class="wrap"><header id="top"><a class="brand" href="#top"><i aria-hidden="true"></i>The Waverly Protocol</a>
+<nav aria-label="Main"><a href="#film">Film</a><a href="#engineering">Engineering</a><a href="#games">Games</a><a href="#contact">Contact</a></nav></header>
+<main><div class="hero"><h1>Waverly Hampton&nbsp;<span>III</span></h1><p>Electrical engineer, filmmaker and game developer<span class="cursor" aria-hidden="true"></span></p></div>
+<section id="film" aria-label="Selected work"><div class="row"><div class="label">Selected work</div><a class="more" href="https://www.youtube.com/@waverlyhampton3">YouTube channel ↗</a></div>
+<div class="grid">
+<article><a href="https://www.youtube.com/watch?v=q9nFmdT-cyQ" class="frame" data-video="q9nFmdT-cyQ" aria-label="Watch Jamie Weavor: Surrealtor Teasor"><img src="https://i.ytimg.com/vi/q9nFmdT-cyQ/maxresdefault.jpg" alt=""><span class="play">Watch film</span></a><small>01 / Short film</small><h3>Jamie Weavor: Surrealtor Teasor</h3><p>Jamie Weavor sells a young couple their first home. Reality has other plans.</p></article>
+<article><a href="https://www.youtube.com/watch?v=sRf0pt10a0g" class="frame" data-video="sRf0pt10a0g" aria-label="Watch Sangre"><img src="https://i.ytimg.com/vi/sRf0pt10a0g/maxresdefault.jpg" alt=""><span class="play">Watch film</span></a><small>02 / Horror short</small><h3>Sangre</h3><p>A young woman finds herself haunted by the demon Sangre.</p></article>
+<article><a href="https://www.youtube.com/watch?v=sKQJ0ZB7NhA" class="frame" data-video="sKQJ0ZB7NhA" aria-label="Watch Voice-Controlled Wheelchair"><img src="https://i.ytimg.com/vi/sKQJ0ZB7NhA/maxresdefault.jpg" alt=""><span class="play">Watch demo</span></a><small>03 / Electrical engineering</small><h3>Voice-Controlled Wheelchair</h3><p>Can a spoken command replace a joystick? Our senior design team built a prototype to find out.</p><a class="more" href="#engineering">Project notes ↓</a></article>
+</div><div class="line row"><p>I wrote, produced and directed both films.</p><a class="more" href="https://www.threads.com/@waverlyhamptoniii/post/DgZ5klECftw">In development: Prisms ↗</a></div></section>
+<section class="split" id="engineering"><div><div class="label">Engineering / Sacramento State</div><h2>Machines that<br> move people.</h2></div><div class="copy"><p>For someone who can’t use a joystick, even a powered wheelchair can be difficult to control. My senior design team spent eight months building a wheelchair that responds to voice commands.</p><p>In 2022, I worked alongside Erik Coleman, Shazib Naveed and Pho Le as Team 13. Our demo shows the prototype in motion. The outtakes show the people behind it.</p><div class="links"><a href="https://www.youtube.com/shorts/sKQJ0ZB7NhA" data-video="sKQJ0ZB7NhA">Watch the demo ▶</a><a href="https://www.youtube.com/watch?v=vCgTZxeB9V0" data-video="vCgTZxeB9V0">Bloopers ▶</a><a href="https://www.threads.com/@waverlyhamptoniii/post/DfvaFQPDBx2">Project post ↗</a><a href="https://github.com/waverlyhamptoniii">GitHub ↗</a><a href="mailto:waverlyhampton3@icloud.com?subject=Engineering%20resume%20request">Request résumé ↗</a></div></div></section>
+<section class="split" id="games"><div><div class="label">Games / Founder</div><h2>Wisher Studios</h2></div><div class="copy"><p>I founded Wisher Studios, home to Token Gamer Company and its independent game label, GameOne Games.</p><div class="links"><a href="https://wisherstudios.com/">Wisher Studios ↗</a><a href="https://gameonegames.com/">GameOne Games ↗</a></div></div></section>
+<section class="split" id="contact"><div><div class="label">Contact</div><h2>Let’s talk.</h2></div><div><a class="email" href="mailto:waverlyhampton3@icloud.com">Email me ↗</a>
+<div class="links" style="margin-top:18px"><a href="https://www.instagram.com/waverlyhamptoniii/">Instagram</a><a href="https://www.threads.com/@waverlyhamptoniii">Threads</a><a href="https://www.facebook.com/waverly.hamptoniii.54">Facebook</a><a href="https://www.tiktok.com/@waverlyhampton3">TikTok</a></div></div></section></main>
+<footer class="line"><span>© <span id="year">2027</span> Waverly Hampton III</span><a href="#top">Back to top ↑</a></footer></div>
+<dialog aria-label="Video player"><div class="row"><a class="more" id="watch" target="_blank" rel="noopener">Open on YouTube ↗</a><button type="button">Close ✕</button></div><div id="player"></div></dialog>
 <script>
-(function(){var msgs=["booting the waverly protocol","loading engineer…","loading filmmaker…","loading game dev…","ready."];
-var fill=document.getElementById('loadfill'),msg=document.getElementById('loadmsg'),loader=document.getElementById('loader'),i=0;
-var tick=setInterval(function(){i++;fill.style.width=Math.min(100,i*28)+'%';if(msgs[i])msg.textContent=msgs[i];if(i>=4){clearInterval(tick);setTimeout(function(){loader.classList.add('done');reveal();},250);}},260);
-function reveal(){var els=document.querySelectorAll('.reveal');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});els.forEach(function(e){io.observe(e)});}
-setTimeout(function(){loader.classList.add('done');reveal();},3000);})();
-</script>
-</body>
-</html>
+const modal=document.querySelector('dialog'),player=document.querySelector('#player');
+document.querySelector('#year').textContent=new Date().getFullYear();
+document.querySelectorAll('[data-video]').forEach(link=>link.onclick=e=>{
+if(!modal.showModal||e.metaKey||e.ctrlKey||e.shiftKey||location.protocol==='file:')return;
+e.preventDefault();const id=link.dataset.video;
+modal.classList.toggle('short',id==='sKQJ0ZB7NhA');
+document.querySelector('#watch').href=link.href;
+const f=document.createElement('iframe');f.title=link.getAttribute('aria-label')||link.textContent;
+f.referrerPolicy='strict-origin-when-cross-origin';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&playsinline=1';player.replaceChildren(f);modal.showModal()});
+modal.querySelector('button').onclick=()=>modal.close();
+modal.onclose=()=>player.replaceChildren();
+</script></body></html>
